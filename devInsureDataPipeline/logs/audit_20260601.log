@@ -1,0 +1,33 @@
+2026-06-01 17:41:02 | INFO | [INGESTION] File=agents_20260525.csv | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [PREPROCESS] File=agents_20260525.csv | RowsIn=15 | RowsOut=15 | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [INGESTION] File=claims_20260525.csv | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [PREPROCESS] File=claims_20260525.csv | RowsIn=182 | RowsOut=182 | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [INGESTION] File=customers_20260525.csv | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [PREPROCESS] File=customers_20260525.csv | RowsIn=80 | RowsOut=80 | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [INGESTION] File=payments_20260525.csv | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [PREPROCESS] File=payments_20260525.csv | RowsIn=182 | RowsOut=182 | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [INGESTION] File=policies_20260525.csv | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [PREPROCESS] File=policies_20260525.csv | RowsIn=123 | RowsOut=123 | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [RETENTION] File=agents_20260525.csv | Archive=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\retention\archive\20260601\DataFiles\agents_20260525.csv | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [RETENTION] File=claims_20260525.csv | Archive=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\retention\archive\20260601\DataFiles\claims_20260525.csv | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [RETENTION] File=customers_20260525.csv | Archive=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\retention\archive\20260601\DataFiles\customers_20260525.csv | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [RETENTION] File=payments_20260525.csv | Archive=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\retention\archive\20260601\DataFiles\payments_20260525.csv | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [RETENTION] File=policies_20260525.csv | Archive=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\retention\archive\20260601\DataFiles\policies_20260525.csv | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [RETENTION] File=DataFiles.zip | Archive=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\retention\archive\20260601\DataFiles.zip | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [RETENTION] File=agents_20260525.json | Archive=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\retention\archive\20260601\ControlFiles\agents_20260525.json | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [RETENTION] File=claims_20260525.json | Archive=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\retention\archive\20260601\ControlFiles\claims_20260525.json | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [RETENTION] File=customers_20260525.json | Archive=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\retention\archive\20260601\ControlFiles\customers_20260525.json | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [RETENTION] File=payments_20260525.json | Archive=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\retention\archive\20260601\ControlFiles\payments_20260525.json | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [RETENTION] File=policies_20260525.json | Archive=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\retention\archive\20260601\ControlFiles\policies_20260525.json | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [RETENTION] File=ControlFiles.zip | Archive=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\retention\archive\20260601\ControlFiles.zip | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [INGESTION] File=Validation | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [INGESTION] File=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\preprocessed\claims_20260525.parquet | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [INGESTION] File=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\preprocessed\policies_20260525.parquet | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [INGESTION] File=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\preprocessed\customers_20260525.parquet | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [INGESTION] File=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\preprocessed\payments_20260525.parquet | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [PREPROCESS] File=Read PreProcess Data and remove duplicate | RowsIn=273 | RowsOut=182 | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [PREPROCESS] File=Curated Build | RowsIn=182 | RowsOut=182 | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [INGESTION] File=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\curated\claims_enriched.parquet | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [PREPROCESS] File=Read Curated Data and remove duplicate | RowsIn=182 | RowsOut=5 | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [INGESTION] File=C:\Users\Satish Shinde\PycharmProjects\InsureDataPipelineData\devInsureDataPipeline\data\curated\claims_enriched.parquet | Status=SUCCESS
+2026-06-01 17:41:02 | INFO | [PREPROCESS] File=Read Curated Data and remove duplicate | RowsIn=182 | RowsOut=10 | Status=SUCCESS
